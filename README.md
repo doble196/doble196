@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Rensley Ramos, Founder of SebasTN Inc., New York" src="./assets/header-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Rensley Ramos: Access0x1, ClickReserv, Colmado, quantL, Realsley, reserv.click, GitHat, AllFans, HemiAI and SebasTN" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 Founder of **SebasTN Inc.** in New York. I build the products businesses run on every day: booking, ordering, payments, selling, and the AI that works inside all of them. Idea to live product, end to end.
