@@ -10,7 +10,7 @@ Founder & CEO of **SebasTN Inc.** in New York. I build the products businesses r
 | | What it does |
 |---|---|
 | **[SebasTN](https://sebastn.com)** | Payments for businesses: card and digital dollars, in one place. |
-| **[Access0x1](https://access0x1.com)** | The Access0x1 Hook: a Uniswap pool priced by Chainlink. Bring any coin, earn from every trade. |
+| **[Access0x1](https://access0x1.com)** | The payment network under every product here: card or wallet, paid straight to the business. |
 | **[ClickReserv](https://clickreserv.com)** | Booking software for 200+ business types: bookings, payments, a website and reminders, in one place. |
 | **[Colmado](https://colmado.click)** | Online ordering for local shops and restaurants: menu, orders, pickup and delivery. |
 | **[Realsley](https://realsley.click)** | Sell your home, with or without an agent. |
@@ -30,7 +30,7 @@ Founder & CEO of **SebasTN Inc.** in New York. I build the products businesses r
 
 ### Along the way
 
-- Uniswap Hook Incubator, cohort 11.
+- Graduate of the Uniswap Hook Incubator, cohort 11, with the Access0x1 Hook.
 - ENS prize at ETHGlobal for Access0x1: pay anyone by their ENS name.
 - **[access0x1-snap](https://github.com/Access0x1/access0x1-snap)**: see who you are paying and what they receive, before you sign.
 
