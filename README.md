@@ -3,7 +3,7 @@
   <img alt="Rensley Ramos: Access0x1, ClickReserv, Colmado, quantL, Realsley, reserv.click, GitHat, AllFans, HemiAI and SebasTN" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-Founder of **SebasTN Inc.** in New York. I build the products businesses run on every day: booking, ordering, payments, selling, and the AI that works inside all of them. Idea to live product, end to end.
+Founder & CEO of **SebasTN Inc.** in New York. I build the products businesses run on every day: booking, ordering, payments, selling, and the AI that works inside all of them. Idea to live product, end to end.
 
 ### SebasTN Inc.
 
@@ -26,7 +26,7 @@ Founder of **SebasTN Inc.** in New York. I build the products businesses run on 
 | | What it does |
 |---|---|
 | **[quantL](https://quantl.click)** | Stocks on chain: live prices, pools, and buying with any coin. |
-| **[Rebato](https://rebato.click)** | Money back the moment you pay. |
+| **[Rebato](https://access0x1.com/rebates)** | Money back the moment you pay. |
 
 ### Along the way
 
@@ -36,4 +36,4 @@ Founder of **SebasTN Inc.** in New York. I build the products businesses run on 
 
 ### Contact
 
-[sebastn.com](https://sebastn.com) · [Crunchbase](https://www.crunchbase.com/organization/sebastn) · [X @Rensley_Ramos](https://x.com/Rensley_Ramos) · New York
+[sebastn.com](https://sebastn.com) · [Crunchbase](https://www.crunchbase.com/person/rensley-r) · [LinkedIn](https://www.linkedin.com/in/rensley-2-nfty/) · [X @Rensley_Ramos](https://x.com/Rensley_Ramos) · New York
